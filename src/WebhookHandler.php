@@ -201,6 +201,7 @@ class WebhookHandler
      *   4 - Cancelled
      *   5 - Manual recharge, treated as paid
      *   6 - Confirming, treated as pending
+     *   7 - Marked as paid by an admin, treated as paid
      *
      * @param array $data Callback payload
      * @return string Normalized status: paid, pending, expired, cancelled
@@ -212,6 +213,7 @@ class WebhookHandler
         switch ($status) {
             case 2:
             case 5:
+            case 7:
                 return 'paid';
             case 1:
             case 6:

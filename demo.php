@@ -226,6 +226,7 @@ test('Webhook - resolveStatus() 状态映射', function () {
 		['status' => 4, 'expected' => 'cancelled'],
 		['status' => 5, 'expected' => 'paid'],
 		['status' => 6, 'expected' => 'pending'],
+		['status' => 7, 'expected' => 'paid'],
 		['status' => 99, 'expected' => 'unknown'],
 	];
 
