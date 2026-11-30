@@ -281,6 +281,7 @@ The helper validates the scheme, network, matching Circle USDC contract, and EIP
 | 4 | Cancelled | `cancelled` |
 | 5 | Manual recharge | `paid` |
 | 6 | Confirming on-chain | `pending` |
+| 7 | Marked as paid by an admin | `paid` |
 
 ## Configuration Options
 
